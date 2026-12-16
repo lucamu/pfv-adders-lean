@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "PFV Adders Lean Proofs: Machine-Checked Polynomial Formal Verification of Adders in Lean 4"
+type: software
+authors:
+  - family-names: Müller
+    given-names: Luca
+    affiliation: DFKI
+license: MIT
+version: 1.0.0
+repository-code: "https://github.com/lucamu/pfv-adders-lean"
+keywords:
+  - Lean 4
+  - Mathlib
+  - binary decision diagrams
+  - polynomial formal verification
+  - adder circuits

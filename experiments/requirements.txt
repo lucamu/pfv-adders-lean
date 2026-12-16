@@ -1,0 +1,3 @@
+# Python packages for experiments/e5_cudd.py (installed into .venv by scripts/check.sh).
+# The dd 0.6.0 wheels for Linux include CUDD 3.0.0 (module dd.cudd).
+dd==0.6.0
